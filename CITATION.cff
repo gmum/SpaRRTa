@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or benchmark, please cite the paper below."
+title: "SpaRRTa: A Synthetic Benchmark for Evaluating Spatial Intelligence in Visual Foundation Models"
+type: software
+license: MIT
+authors:
+  - family-names: "Kargin"
+    given-names: "Turhan Can"
+  - family-names: "Jasiński"
+    given-names: "Wojciech"
+  - family-names: "Pardyl"
+    given-names: "Adam"
+  - family-names: "Zieliński"
+    given-names: "Bartosz"
+  - family-names: "Przewięźlikowski"
+    given-names: "Marcin"
+preferred-citation:
+  type: article
+  title: "SpaRRTa: A Synthetic Benchmark for Evaluating Spatial Intelligence in Visual Foundation Models"
+  authors:
+    - family-names: "Kargin"
+      given-names: "Turhan Can"
+    - family-names: "Jasiński"
+      given-names: "Wojciech"
+    - family-names: "Pardyl"
+      given-names: "Adam"
+    - family-names: "Zieliński"
+      given-names: "Bartosz"
+    - family-names: "Przewięźlikowski"
+      given-names: "Marcin"
+  journal: "International Journal of Computer Vision"
+  volume: 134
+  start: 521
+  year: 2026
+  doi: "10.1007/s11263-026-03112-7"
+  url: "https://link.springer.com/article/10.1007/s11263-026-03112-7"
